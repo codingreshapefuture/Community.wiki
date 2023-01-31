@@ -18,7 +18,7 @@
 
 ### Thông báo chuyển Domain
 
-Kể từ 31/01/2023, CRF sẽ chuyển tất cả các trang liên quan (home, profile, education, blog) về crfnetwork[.]cyou
+Kể từ 31/01/2023, CRF sẽ chuyển tất cả các trang liên quan (home, profile, education, blog) về https://www.crfnetwork.cyou
 
 ### [Offer cho fan CRF]
 
