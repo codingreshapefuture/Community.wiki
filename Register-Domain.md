@@ -1,5 +1,5 @@
 <p align="center"><img src="https://raw.githubusercontent.com/open-domains/register/main/media/icon.png" height="128"></p>
-<h1 align="center">Open Domains</h1>
+<h1 align="center">Free Domains</h1>
 
 <p align="center">
   <a href="https://github.com/codingreshapefuture/Community/issues"><img src="https://img.shields.io/github/issues-raw/codingreshapefuture/Community?label=issues&style=for-the-badge"></a>
