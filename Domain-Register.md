@@ -91,7 +91,8 @@ Các bạn sẽ được cấp một free subdomain `*.crfnetwork.cyou` (example
 ## Cách đăng ký tên miền
 
 1. Đầu tiên, đảm bảo bạn đã **Star** và **[Fork](https://github.com/codingreshapefuture/Community/fork)** dự án này
-2. Trước khi bắt đầu, hãy chọn cho mình một cái tên thật ngầu và độc nhất, kiểm tra những tên miền đã được duyệt và đăng ký tại [Closed Issues](https://github.com/codingreshapefuture/Community/issues?q=is%3Aissue+is%3Aclosed)
+2. Trước khi bắt đầu, hãy chọn cho mình một cái tên thật ngầu và độc nhất
+3. Đảm bảo tên miền của bạn không trùn với các miền đã được duyệt tại [Closed Issues](https://github.com/codingreshapefuture/Community/issues?q=is%3Aissue+is%3Aclosed)
 3. Mở một **[Issue](https://github.com/codingreshapefuture/Community/issues/new/choose)** và cung cấp thông tin như hình bên dưới
 4. Chỉnh sửa thông tin của bạn theo hướng dẫn
 5. :warning: Chắc chắn bạn đã đọc trạng thái phản hồi và luật phòng chống vi phạm tại [ISSUE_REVIEW](https://github.com/codingreshapefuture/Community/blob/main/ISSUE_REVIEW.md) trước khi yêu cầu
